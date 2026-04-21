@@ -1,0 +1,5 @@
+/* styles_forms.css
+   Archivo de compatibilidad: importa todos los estilos desde styles_panel.css
+   Esto permite que referencias antiguas sigan funcionando sin duplicación.
+*/
+@import url('styles_panel.css');

@@ -1,0 +1,10 @@
+[ 2026-02-26 00:50:11 ] - Contenido de la sesión en auth_check.php:
+Array
+(
+    [user_id] => 1
+    [username] => Admin
+    [rol] => administrador
+    [authenticated] => 1
+)
+
+--------------------
